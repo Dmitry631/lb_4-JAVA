@@ -16,6 +16,9 @@ public class GenericRepository<T> {
     }
 
     public boolean add(T item) {
+        if(item == null)
+            return false;
+
         Object identity = extractor.getIdentity(item);
 
 
